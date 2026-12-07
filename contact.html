@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto | Aníbal de Jewelry</title>
+<meta name="description" content="Escríbenos para comprar, reparar o diseñar una joya a medida.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;1,500&amp;family=Hanken+Grotesk:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="contenedor">
+    <a class="logo" href="index.html">Aníbal <span>de</span> Jewelry</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav class="site-nav" id="menu" aria-label="Principal"><ul><li><a href="index.html">Inicio</a></li><li><a href="about.html">Nosotros</a></li><li><a href="catalog.html">Catálogo</a></li><li><a href="contact.html" aria-current="page">Contacto</a></li></ul></nav>
+  </div>
+</header>
+<main id="contenido">
+<section class="encabezado-pagina" aria-labelledby="h-con"><div class="contenedor"><h1 id="h-con">Contacto</h1><p>Cuéntanos qué pieza buscas o qué quieres diseñar.</p></div></section>
+<section><div class="contenedor contacto-layout">
+  <form id="form-contacto" novalidate aria-labelledby="h-form">
+    <h2 id="h-form">Escríbenos</h2>
+    <div class="campo"><label for="nombre">Nombre completo</label><input id="nombre" name="nombre" type="text" required minlength="3" autocomplete="name" aria-describedby="nombre-error"><p class="error" id="nombre-error" aria-live="polite"></p></div>
+    <div class="campo"><label for="correo">Correo electrónico</label><input id="correo" name="correo" type="email" required autocomplete="email" aria-describedby="correo-error"><p class="error" id="correo-error" aria-live="polite"></p></div>
+    <div class="campo"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" required pattern="\+[0-9][0-9 \-]{7,18}" data-error="Escribe el número con código de país, empezando por +. Ejemplo: +1 849 555 0142 o +34 612 345 678." placeholder="+1 849 555 0142" autocomplete="tel" aria-describedby="telefono-ayuda telefono-error"><p class="ayuda" id="telefono-ayuda">Incluye el código de país con +. Ejemplo: +34 612 345 678</p><p class="error" id="telefono-error" aria-live="polite"></p></div>
+    <div class="campo"><label for="asunto">Motivo</label>
+      <select id="asunto" name="asunto" required aria-describedby="asunto-error"><option value="">Selecciona una opción</option><option>Comprar una pieza del catálogo</option><option>Diseño a medida</option><option>Reparación o ajuste</option><option>Otro</option></select>
+      <p class="error" id="asunto-error" aria-live="polite"></p></div>
+    <div class="campo"><label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" name="mensaje" rows="5" required minlength="20" aria-describedby="mensaje-ayuda mensaje-error"></textarea>
+      <p class="ayuda" id="mensaje-ayuda">Mínimo 20 caracteres.</p><p class="error" id="mensaje-error" aria-live="polite"></p></div>
+    <div class="campo campo--check"><input id="privacidad" name="privacidad" type="checkbox" required aria-describedby="privacidad-error"><label for="privacidad">Acepto que usen mis datos para responder esta solicitud.</label><p class="error" id="privacidad-error" aria-live="polite"></p></div>
+    <button class="btn" type="submit">Enviar mensaje</button>
+    <p id="estado-form" class="estado" role="status"></p>
+  </form>
+  <aside aria-labelledby="h-info"><h2 id="h-info">Visítanos</h2>
+    <address><p><strong>Taller y tienda</strong><br>Av. Principal 123, Local 4<br>Tu ciudad</p><p><strong>Teléfono y WhatsApp</strong><br><a href="tel:+18498799371">+1 849-879-9371</a></p><p><strong>Correo</strong><br>contacto@anibaldejewelry.com</p><p><strong>Horario</strong><br>Lunes a sábado, 9:00 a 18:00</p></address>
+  </aside>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="contenedor">
+    <div><p class="logo">Aníbal <span>de</span> Jewelry</p><p>Joyería fina hecha a mano, con certificado de autenticidad.</p></div>
+    <nav aria-label="Pie de página"><p><a href="index.html">Inicio</a></p><p><a href="about.html">Nosotros</a></p><p><a href="catalog.html">Catálogo</a></p><p><a href="contact.html">Contacto</a></p></nav>
+    <address><p><a href="tel:+18498799371">+1 849-879-9371</a></p><p>contacto@anibaldejewelry.com</p><p>Lun a sáb, 9:00 a 18:00</p></address>
+  </div>
+  <div class="contenedor"><small>&copy; <span class="anio">2026</span> Aníbal de Jewelry. Proyecto académico.</small></div>
+</footer>
+<script src="main.js"></script>
+<script src="form.js"></script>
+</body>
+</html>

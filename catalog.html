@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo | Aníbal de Jewelry</title>
+<meta name="description" content="Catálogo dinámico de joyas generado con XML y XSLT.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;1,500&amp;family=Hanken+Grotesk:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="contenedor">
+    <a class="logo" href="index.html">Aníbal <span>de</span> Jewelry</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav class="site-nav" id="menu" aria-label="Principal"><ul><li><a href="index.html">Inicio</a></li><li><a href="about.html">Nosotros</a></li><li><a href="catalog.html" aria-current="page">Catálogo</a></li><li><a href="contact.html">Contacto</a></li></ul></nav>
+  </div>
+</header>
+<main id="contenido">
+<section class="encabezado-pagina" aria-labelledby="h-cat"><div class="contenedor"><h1 id="h-cat">Catálogo</h1><p>Piezas cargadas en vivo desde nuestro archivo XML y presentadas con una hoja XSLT.</p></div></section>
+<section><div class="contenedor">
+  <div class="filtros" role="group" aria-label="Filtrar por categoría">
+    <button type="button" data-filtro="todos" aria-pressed="true">Todas</button>
+    <button type="button" data-filtro="Anillos" aria-pressed="false">Anillos</button>
+    <button type="button" data-filtro="Collares" aria-pressed="false">Collares</button>
+    <button type="button" data-filtro="Aretes" aria-pressed="false">Aretes</button>
+    <button type="button" data-filtro="Pulseras" aria-pressed="false">Pulseras</button>
+  </div>
+  <p id="estado-filtro" class="ayuda" role="status">Mostrando todas las piezas.</p>
+  <div id="catalogo-root" aria-busy="true" aria-live="polite"><p>Cargando catálogo…</p></div>
+  <noscript><p class="estado error">El catálogo necesita JavaScript activado para aplicar la transformación XSLT.</p></noscript>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="contenedor">
+    <div><p class="logo">Aníbal <span>de</span> Jewelry</p><p>Joyería fina hecha a mano, con certificado de autenticidad.</p></div>
+    <nav aria-label="Pie de página"><p><a href="index.html">Inicio</a></p><p><a href="about.html">Nosotros</a></p><p><a href="catalog.html">Catálogo</a></p><p><a href="contact.html">Contacto</a></p></nav>
+    <address><p><a href="tel:+18498799371">+1 849-879-9371</a></p><p>contacto@anibaldejewelry.com</p><p>Lun a sáb, 9:00 a 18:00</p></address>
+  </div>
+  <div class="contenedor"><small>&copy; <span class="anio">2026</span> Aníbal de Jewelry. Proyecto académico.</small></div>
+</footer>
+<script src="main.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xslt-polyfill/1.0.38/xslt-polyfill.min.js"></script>
+<script src="catalog.js"></script>
+</body>
+</html>

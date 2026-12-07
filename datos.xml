@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="datos.xsd">
+  <joya id="J001">
+    <nombre>Anillo Solitario Aurora</nombre>
+    <categoria>Anillos</categoria>
+    <material>Oro 18k y diamante</material>
+    <precio moneda="DOP">114460</precio>
+    <descripcion>Un diamante de 0,5 quilates sostenido por seis garras de oro; pensado para una propuesta que se recuerde.</descripcion>
+    <imagen>anillo-solitario.svg</imagen>
+    <stock>4</stock>
+  </joya>
+  <joya id="J002">
+    <nombre>Anillo Esmeralda Real</nombre>
+    <categoria>Anillos</categoria>
+    <material>Oro amarillo 18k y esmeralda</material>
+    <precio moneda="DOP">148488</precio>
+    <descripcion>Esmeralda colombiana de talla esmeralda con un brillo verde profundo y montura baja.</descripcion>
+    <imagen>anillo-esmeralda.svg</imagen>
+    <stock>2</stock>
+  </joya>
+  <joya id="J003">
+    <nombre>Collar Luna de Zafiro</nombre>
+    <categoria>Collares</categoria>
+    <material>Plata 925 y zafiro</material>
+    <precio moneda="DOP">25985</precio>
+    <descripcion>Cadena fina de plata con un zafiro azul medianoche que reposa justo sobre la clavícula.</descripcion>
+    <imagen>collar-luna.svg</imagen>
+    <stock>9</stock>
+  </joya>
+  <joya id="J004">
+    <nombre>Gargantilla Perlas del Caribe</nombre>
+    <categoria>Collares</categoria>
+    <material>Perlas cultivadas y oro 18k</material>
+    <precio moneda="DOP">42690</precio>
+    <descripcion>Trece perlas cultivadas seleccionadas a mano, con broche de oro y ajuste a la medida.</descripcion>
+    <imagen>gargantilla-perlas.svg</imagen>
+    <stock>5</stock>
+  </joya>
+  <joya id="J005">
+    <nombre>Aretes Rubí Imperial</nombre>
+    <categoria>Aretes</categoria>
+    <material>Oro rosado 18k y rubí</material>
+    <precio moneda="DOP">60633</precio>
+    <descripcion>Aretes colgantes en forma de gota con rubíes de color sangre de paloma.</descripcion>
+    <imagen>aretes-rubi.svg</imagen>
+    <stock>3</stock>
+  </joya>
+  <joya id="J006">
+    <nombre>Pulsera Tennis Brillante</nombre>
+    <categoria>Pulseras</categoria>
+    <material>Plata 925 y circonias</material>
+    <precio moneda="DOP">33410</precio>
+    <descripcion>Veinticuatro circonias engastadas en línea continua que acompañan cada movimiento de la muñeca.</descripcion>
+    <imagen>pulsera-tennis.svg</imagen>
+    <stock>12</stock>
+  </joya>
+  <joya id="J007">
+    <nombre>Dije Corazón Rosé</nombre>
+    <categoria>Collares</categoria>
+    <material>Oro rosado 14k</material>
+    <precio moneda="DOP">19180</precio>
+    <descripcion>Un corazón pulido a espejo sobre cadena delicada, ideal para regalar sin ocasión.</descripcion>
+    <imagen>dije-corazon.svg</imagen>
+    <stock>15</stock>
+  </joya>
+  <joya id="J008">
+    <nombre>Brazalete Dorado Clásico</nombre>
+    <categoria>Pulseras</categoria>
+    <material>Oro 18k y rubíes</material>
+    <precio moneda="DOP">81668</precio>
+    <descripcion>Brazalete rígido de oro con dos rubíes en los extremos; se ajusta sin broche.</descripcion>
+    <imagen>brazalete-dorado.svg</imagen>
+    <stock>0</stock>
+  </joya>
+  <joya id="J009">
+    <nombre>Aretes Gota de Esmeralda</nombre>
+    <categoria>Aretes</categoria>
+    <material>Oro 18k y esmeralda</material>
+    <precio moneda="DOP">47021</precio>
+    <descripcion>Gotas de esmeralda talladas a mano, enmarcadas en un borde de oro trabajado.</descripcion>
+    <imagen>aretes-esmeralda.svg</imagen>
+    <stock>6</stock>
+  </joya>
+</catalogo>

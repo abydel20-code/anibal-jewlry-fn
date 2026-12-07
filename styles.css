@@ -1,0 +1,123 @@
+/* ===== 1. Variables ===== */
+:root{
+  --tinta:#1c1424; --tinta-2:#2b1f3a; --perla:#f7f4ef; --champan:#b8934a; --champan-osc:#8d6c28;
+  --rubor:#ecd6cc; --texto:#2a2230; --suave:#6a6173; --error:#b3261e; --ok:#1b6b3a;
+  --f-titulo:'Bodoni Moda','Didot','Times New Roman',serif;
+  --f-texto:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --radio:4px; --max:1160px; --pad:clamp(1rem,4vw,2rem);
+  --sombra:0 12px 28px rgba(28,20,36,.16); --t:.3s ease;
+}
+/* ===== 2. Base ===== */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--f-texto);font-size:1.05rem;line-height:1.65;color:var(--texto);background:var(--perla)}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--f-titulo);line-height:1.15;margin:0 0 .6em;font-weight:500}
+h1{font-size:clamp(2.2rem,7vw,4rem)} h2{font-size:clamp(1.6rem,4vw,2.4rem)} h3{font-size:1.3rem}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--champan-osc)}
+:focus-visible{outline:3px solid var(--champan);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--champan);color:var(--tinta);padding:.6rem 1rem;z-index:100}
+.skip:focus{left:0}
+.contenedor{width:min(100% - 2*var(--pad),var(--max));margin-inline:auto}
+section{padding-block:clamp(2.5rem,7vw,5rem)}
+/* ===== 3. Header / nav ===== */
+.site-header{background:var(--tinta);color:var(--perla);position:sticky;top:0;z-index:50}
+.site-header .contenedor{display:flex;align-items:center;justify-content:space-between;padding-block:.8rem}
+.logo{font-family:var(--f-titulo);font-size:1.5rem;color:var(--perla);text-decoration:none;letter-spacing:.02em}
+.logo span{color:var(--champan);font-style:italic}
+.nav-toggle{background:none;border:1px solid var(--champan);color:var(--perla);padding:.45rem .9rem;border-radius:var(--radio);font:inherit;cursor:pointer;transition:background var(--t)}
+.nav-toggle:hover{background:var(--tinta-2)}
+.site-nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--tinta-2)}
+.site-nav.abierto{display:block}
+.site-nav ul{list-style:none;margin:0;padding:.5rem var(--pad) 1rem;display:flex;flex-direction:column;gap:.2rem}
+.site-nav a{display:block;padding:.6rem 0;color:var(--perla);text-decoration:none;border-bottom:2px solid transparent;transition:color var(--t),border-color var(--t)}
+.site-nav a:hover,.site-nav a[aria-current="page"]{color:var(--champan);border-color:var(--champan)}
+/* ===== 4. Botones ===== */
+.btn{display:inline-block;padding:.8rem 1.6rem;border:1px solid var(--champan);background:var(--champan);color:var(--tinta);font:inherit;font-weight:600;text-decoration:none;border-radius:var(--radio);cursor:pointer;transition:background var(--t),color var(--t),transform var(--t)}
+.btn:hover{background:transparent;color:var(--champan);transform:translateY(-2px)}
+.btn--linea{background:transparent;color:var(--perla)}
+.btn--linea:hover{background:var(--champan);color:var(--tinta)}
+.acciones{display:flex;flex-wrap:wrap;gap:.8rem}
+/* ===== 5. Hero (única animación de entrada) ===== */
+.hero{background:radial-gradient(ellipse at 70% 20%,var(--tinta-2),var(--tinta));color:var(--perla);padding-block:clamp(2.5rem,8vw,6rem)}
+.hero .contenedor{display:grid;gap:2rem;align-items:center}
+.hero p{color:#d9d1e0;font-size:1.15rem}
+.hero h1{animation:entrada 1s ease both}
+.hero__img{animation:brillo 1.4s ease both .2s}
+@keyframes entrada{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes brillo{from{opacity:0;filter:brightness(.5)}to{opacity:1;filter:none}}
+.encabezado-pagina{background:var(--tinta);color:var(--perla);padding-block:clamp(2rem,6vw,4rem)}
+.encabezado-pagina p{color:#d9d1e0}
+/* ===== 6. Grid y tarjetas ===== */
+.grid{display:grid;gap:1.5rem;grid-template-columns:1fr}
+.card{background:#fff;border-radius:var(--radio);overflow:hidden;box-shadow:0 1px 0 rgba(28,20,36,.12);transition:transform var(--t),box-shadow var(--t)}
+.card:hover{transform:translateY(-6px);box-shadow:var(--sombra)}
+.card img{width:100%;aspect-ratio:1/1;object-fit:cover;background:var(--tinta)}
+.card__cuerpo{padding:1.1rem 1.2rem 1.3rem}
+.producto__cat{color:var(--champan-osc);font-weight:600;margin-bottom:.2em}
+.producto__mat{color:var(--suave);font-size:.95rem}
+.producto__pie{display:flex;justify-content:space-between;align-items:center;margin:0}
+.precio{font-family:var(--f-titulo);font-size:1.35rem}
+.etiqueta{font-size:.85rem;padding:.2rem .6rem;border:1px solid var(--ok);color:var(--ok);border-radius:99px}
+.etiqueta--poco{border-color:var(--champan-osc);color:var(--champan-osc)}
+.etiqueta--agotado{border-color:var(--error);color:var(--error)}
+.producto[hidden],tr[hidden]{display:none}
+.fondo-rubor{background:var(--rubor)}
+.valor{border-left:3px solid var(--champan);padding-left:1rem}
+/* ===== 7. Filtros ===== */
+.filtros{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
+.filtros button{font:inherit;padding:.5rem 1.1rem;background:transparent;border:1px solid var(--tinta);color:var(--tinta);border-radius:99px;cursor:pointer;transition:background var(--t),color var(--t)}
+.filtros button:hover,.filtros button[aria-pressed="true"]{background:var(--tinta);color:var(--perla)}
+/* ===== 8. Tabla ===== */
+.tabla-wrap{overflow-x:auto;background:#fff;border-radius:var(--radio);box-shadow:0 1px 0 rgba(28,20,36,.12)}
+table{width:100%;border-collapse:collapse;min-width:620px}
+caption{text-align:left;padding:1rem;color:var(--suave);font-size:.95rem}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid #e6e0ea}
+thead th{background:var(--tinta);color:var(--perla)}
+tbody tr{transition:background var(--t)} tbody tr:hover{background:var(--rubor)}
+tfoot th,tfoot td{background:var(--perla);font-weight:600}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+thead th.num{text-align:right}
+/* ===== 9. Formulario ===== */
+.contacto-layout{display:grid;gap:2.5rem}
+form{display:grid;gap:1.2rem}
+.campo label{display:block;font-weight:600;margin-bottom:.3rem}
+.campo input,.campo select,.campo textarea{width:100%;font:inherit;padding:.7rem .8rem;border:1px solid #a89fb2;border-radius:var(--radio);background:#fff;transition:border-color var(--t),box-shadow var(--t)}
+.campo input:focus,.campo select:focus,.campo textarea:focus{border-color:var(--champan-osc);box-shadow:0 0 0 3px rgba(184,147,74,.3);outline:none}
+.campo [aria-invalid="true"]{border-color:var(--error)}
+.campo [aria-invalid="false"]{border-color:var(--ok)}
+.ayuda{font-size:.9rem;color:var(--suave);margin:.25rem 0 0}
+.error{color:var(--error);font-size:.92rem;min-height:1.2em;margin:.25rem 0 0}
+.campo--check{display:flex;gap:.6rem;align-items:flex-start;flex-wrap:wrap}
+.campo--check input{width:auto;margin-top:.35rem}
+.campo--check .error{flex-basis:100%}
+.estado{padding:.9rem 1rem;border-radius:var(--radio);display:none}
+.estado.ok{display:block;background:#e3f3e8;color:var(--ok)}
+.estado.error{display:block;background:#fbe6e4;color:var(--error)}
+address{font-style:normal}
+/* ===== 10. Footer ===== */
+.site-footer{background:var(--tinta);color:#d9d1e0;padding-block:2.5rem}
+.site-footer .contenedor{display:grid;gap:1.5rem}
+.site-footer a{color:var(--champan)}
+.site-footer p{margin:0 0 .3em}
+/* ===== 11. Responsive: móvil (base) · tablet · escritorio · pantalla grande ===== */
+@media (min-width:768px){            /* tablet */
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero .contenedor{grid-template-columns:1fr 1fr}
+  .site-footer .contenedor{grid-template-columns:1fr 1fr}
+  .contacto-layout{grid-template-columns:1.3fr 1fr}
+  .dos-col{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+}
+@media (min-width:1024px){           /* escritorio */
+  .nav-toggle{display:none}
+  .site-nav{display:block;position:static;background:none}
+  .site-nav ul{flex-direction:row;gap:2rem;padding:0}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .hero .contenedor{grid-template-columns:1fr 1.2fr}
+  .site-footer .contenedor{grid-template-columns:2fr 1fr 1fr}
+}
+@media (min-width:1440px){           /* pantalla grande */
+  :root{--max:1320px} body{font-size:1.125rem}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
